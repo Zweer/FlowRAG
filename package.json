@@ -70,7 +70,7 @@
   "devDependencies": {
     "@arethetypeswrong/core": "^0.18.5",
     "@astrojs/starlight": "^0.43.2",
-    "@biomejs/biome": "2.5.15",
+    "@biomejs/biome": "2.6.10",
     "@commitlint/cli": "^20.5.2",
     "@commitlint/config-conventional": "^20.5.0",
     "@tsconfig/node22": "^22.0.5",
